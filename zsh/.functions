@@ -75,6 +75,13 @@ stow.down() {
   (cd $DOTFILES_PATH && stow --delete . --target="$HOME/")
 }
 
+# No --adopt: it would move existing files from $HOME into the repo.
+dotfiles.update() {
+  git -C "$DOTFILES_PATH" pull --ff-only &&
+    (cd "$DOTFILES_PATH" && stow --no-folding --restow . --target="$HOME/") &&
+    exec zsh -l
+}
+
 # ─── System ──────────────────────────────────────────────────
 
 update_stack() {
