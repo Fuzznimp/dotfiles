@@ -15,7 +15,7 @@ COMMON_COLORS_BG_JOBS=yellow
 # Host
 common_host() {
   if [[ -n $SSH_CONNECTION ]]; then
-    me="[%m]"
+    me="[󰒋 %m]"
   elif [[ $LOGNAME != $USER ]]; then
     me="%n"
   fi
