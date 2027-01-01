@@ -157,7 +157,7 @@ alias npmrt="npm run type"
 
 # ─── Brew ───────────────────────────────────────────────────────────
 
-alias brew.purge="brew remove --force $(brew list --formula)"
+alias brew.purge='brew remove --force $(brew list --formula)'
 
 # ─── Misc ───────────────────────────────────────────────────────────
 
