@@ -4,7 +4,7 @@
 # Homebrew: puts brew's bin/sbin on PATH, sets MANPATH/INFOPATH.
 if [[ $OS == macos ]]; then
   eval "$(/opt/homebrew/bin/brew shellenv)"
-elif [[ $OS == linux ]]; then
+elif [[ -x /home/linuxbrew/.linuxbrew/bin/brew ]]; then
   eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
 fi
 

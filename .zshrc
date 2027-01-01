@@ -30,7 +30,8 @@ fi
 command -v devenv >/dev/null && eval "$(devenv hook zsh -- --no-reload)"
 
 # $HOMEBREW_PREFIX is exported by `brew shellenv` in .zprofile (macOS or Linux).
-BREW_SHARE="$HOMEBREW_PREFIX/share"
+# Without Homebrew (NixOS), the system profile links the plugins in the same layout.
+BREW_SHARE="${HOMEBREW_PREFIX:-/run/current-system/sw}/share"
 
 source "$BREW_SHARE/zsh-autosuggestions/zsh-autosuggestions.zsh"
 
