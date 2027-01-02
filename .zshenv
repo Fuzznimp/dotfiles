@@ -5,4 +5,8 @@ case "$OSTYPE" in
   linux*)  export OS=linux ;;
 esac
 
+# Editor for tools that open one (sops, crontab, less v).
+export EDITOR=nvim
+export VISUAL=nvim
+
 [[ -f "$HOME/.cargo/env" ]] && . "$HOME/.cargo/env"
